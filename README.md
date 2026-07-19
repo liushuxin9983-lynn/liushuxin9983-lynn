@@ -17,8 +17,6 @@
 <!-- Core Tags -->
 <p>
   <img alt="AI-native" src="https://img.shields.io/badge/AI--native-Builder-6366F1?style=flat-square">
-  <img alt="Super Individual" src="https://img.shields.io/badge/Super%20Individual-%F0%9F%A6%B8%E2%80%8D%E2%99%82%EF%B8%8F-EC4899?style=flat-square">
-  <img alt="PhD Candidate" src="https://img.shields.io/badge/PhD%20Candidate-Scientific%20AI%20for%20Civil%20Infrastructure-A855F7?style=flat-square">
   <img alt="Full-stack" src="https://img.shields.io/badge/stack-full--stack-22C55E?style=flat-square">
 </p>
 
@@ -45,7 +43,6 @@
     <td width="100%" colspan="2" valign="top">
       <h3><a href="https://github.com/liushuxin9983-lynn/offertrack">📋 OfferTrack</a></h3>
       <p>
-        <a href="https://github.com/liushuxin9983-lynn/offertrack"><img alt="Stars" src="https://img.shields.io/github/stars/liushuxin9983-lynn/offertrack?style=for-the-badge&logo=github&color=6366F1"></a>
         <a href="https://liushuxin9983-lynn.github.io/offertrack/"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-Online-22C55E?style=for-the-badge&logo=vercel"></a>
         <img alt="PWA" src="https://img.shields.io/badge/PWA-Ready-EC4899?style=for-the-badge">
       </p>
@@ -106,7 +103,6 @@
 <!-- AI Tools -->
 <img alt="Kimi" src="https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=openai&logoColor=white">
 <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white">
-<img alt="Cherry Studio" src="https://img.shields.io/badge/Cherry%20Studio-FF6B6B?style=for-the-badge&logoColor=white">
 <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
 
 <br><br>
