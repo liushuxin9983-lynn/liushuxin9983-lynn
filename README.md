@@ -159,6 +159,6 @@ graph LR
 
 **💬 Open to chat: AI-native workflows · Smart Cities · Scientific AI for Infrastructure · Solo building**
 
-*"The future belongs to those who can think with AI, not just use it."*
+*"Good  luck, have fun and be safe!"*
 
 </div>
