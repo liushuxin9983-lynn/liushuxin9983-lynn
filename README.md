@@ -4,7 +4,7 @@
 <img width="100%" alt="Header" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=AI-Native%20Super%20Individual&fontSize=48&fontAlignY=36&desc=PhD%20Candidate%20%C2%B7%20Builder%20%C2%B7%20Always%20Learning&descSize=18&descAlignY=58&color=0:6366F1,45:A855F7,100:EC4899&fontColor=FFFFFF">
 
 <!-- Typing Effect -->
-<img alt="Typing" src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2600&pause=800&color=6366F1&center=true&vCenter=true&width=780&lines=AI-native%20builder%20%F0%9F%9A%80;Super%20individual%20%F0%9F%A6%B8%E2%80%8D%E2%99%82%EF%B8%8F;PhD%20%C2%B7%20Smart%20Cities%20%C2%B7%20Code%20%C2%B7%20AI%20%E2%9A%A1">
+<img alt="Typing" src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2600&pause=800&color=6366F1&center=true&vCenter=true&width=780&lines=STEM;Performance%20Coaching;Metaphysics;Finance">
 
 <br>
 
@@ -106,7 +106,7 @@
 <!-- AI Tools -->
 <img alt="Kimi" src="https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=openai&logoColor=white">
 <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white">
-<img alt="Cherry Studio" src="https://img.shields.io/badge/Cherry%20Studio-FF6B6B?style=for-the-badge&logo=codeium&logoColor=white">
+<img alt="Cherry Studio" src="https://img.shields.io/badge/Cherry%20Studio-FF6B6B?style=for-the-badge&logoColor=white">
 <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
 
 <br><br>
@@ -149,8 +149,6 @@ graph LR
 ## 🌱 Now Building
 
 > 🏗️ **WIP:** OfferTrack v2 — adding automated weekly agent-driven retrospectives and data insights.
->
-> 📖 **Reading:** [Papers / books — replace with your own]
 >
 > 🎯 **This month:** Prototype an AI-assisted pipeline for extracting structured experimental data from civil engineering literature.
 
