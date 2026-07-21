@@ -127,8 +127,6 @@ graph LR
     E --> A
 ```
 
-> **Scientific computing × Code × AI** = my leverage triangle.
-
 ---
 
 ## 📊 GitHub Stats
